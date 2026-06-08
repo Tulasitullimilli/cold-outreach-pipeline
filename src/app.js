@@ -8,7 +8,7 @@ const { sendEmail } = require("./services/brevo.service");
 
 async function main() {
     try {
-        const domain = "intercom.com";
+        const domain = process.argv[2] || "intercom.com";;
 
         console.log("Searching decision makers...");
 
